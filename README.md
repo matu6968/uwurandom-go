@@ -15,11 +15,7 @@ import (
 )
 
 func main() {
-	output, err := uwurandom.Generate(5000)
-	if err != nil {
-		fmt.Println(fmt.Sprintf("error: %s", err))
-		return
-	}
+	output := uwurandom.Generate(5000)
 	fmt.Println(strings.Join(output.Output, ""))
 }
 

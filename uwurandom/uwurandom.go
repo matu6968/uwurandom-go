@@ -9,7 +9,7 @@ type UwuOutput struct {
 	Output []string
 }
 
-func Generate(num int) (*UwuOutput, error) {
+func Generate(num int) *UwuOutput {
 	actions := []string{
 		"*tilts head*",
 		"*twitches ears slightly*",
@@ -84,5 +84,5 @@ func Generate(num int) (*UwuOutput, error) {
 	case 9:
 		values.Output = append(values.Output, "owo")
 	}
-	return values, nil
+	return values
 }
